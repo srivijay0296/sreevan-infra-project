@@ -1,10 +1,14 @@
 export const siteConfig = {
   name: 'Sreevan Infra Projects',
   contact: {
-    phone: '',
-    whatsappNumber: '',
+    phone: '8668024887',
+    whatsappNumber: '8668024887',
     email: '',
     address: '',
+    social: {
+      instagram: 'https://instagram.com/srinath',
+      facebook: '',
+    },
   },
   colors: {
     primary: '#080d13',
